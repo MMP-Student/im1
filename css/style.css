@@ -1,0 +1,18 @@
+img {
+    width: 300px;
+    height: auto;
+    display: block;
+}
+
+section img{
+    width: auto;
+    height: 300px;
+    transform: rotate(90deg);
+
+
+}
+
+body{
+    background-color: darkseagreen;
+}
+
