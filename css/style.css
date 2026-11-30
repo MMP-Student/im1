@@ -1,18 +1,83 @@
+
+body{
+    background-color: #B89B7B;
+}
+
 img {
     width: 300px;
     height: auto;
     display: block;
 }
 
-section img{
+section img {
     width: auto;
     height: 300px;
     transform: rotate(90deg);
 
-
 }
 
-body{
-    background-color: darkseagreen;
+
+
+/*from here on is Acoordeon stuff*/
+
+
+.accordion .container {
+    position: relative;
+    margin: 10px 10px;
 }
 
+/* Position the labels relative to the .container. Add padding to the top and bottom and increase font size. Also make it's cursor a pointer */
+
+.accordion .label {
+    position: relative;
+    padding: 10px 0;
+    font-size: 30px;
+    color: black;
+    cursor: pointer;
+}
+
+
+/* Position the plus sign 5px from the right. Center it using the transform property. */
+
+.accordion .label::before {
+    content: '+';
+    color: black;
+    position: absolute;
+    top: 50%;
+    right: -5px;
+    font-size: 30px;
+    transform: translateY(-50%);
+}
+
+/* Hide the content (height: 0), decrease font size, justify text and add transition */
+
+.accordion .content {
+    position: relative;
+    background: white;
+    height: 0;
+    font-size: 20px;
+    text-align: justify;
+    width: 780px;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+/* Add a horizontal line between the contents */
+
+.accordion hr {
+    width: 100px;
+    margin-left: 0;
+    border: 1px solid grey;
+}
+
+
+.accordion .container.active .content {
+    height: 150px;
+}
+
+/* Changes from plus sign to negative sign once active */
+
+.accordion .container.active .label::before {
+    content: '-';
+    font-size: 30px;
+}
