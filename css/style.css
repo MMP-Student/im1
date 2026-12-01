@@ -10,19 +10,99 @@ html{
     --text-color-titel: #323735;
     --text-color-alt: #21426B;
     --text-color-fliesstext: #444A48;
+    --font-heads: "IM Fell English SC", Serif;
 
 }
+
+
 
 body{
     margin: 50px;
-    padding:20px;
+    padding:20px 70px 20px 20px;
     background-color: var(--background-color-1) ;
+    position: relative;
 }
+
 
 
 nav {
     gap: 30px;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+
 }
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+
+}
+
+
+
+nav ul li a,
+nav ul li p {
+    display: grid;
+    place-items: center;
+
+    height: 100px;
+    padding: 0 15px;
+    margin: 0;
+
+    text-decoration: none;
+    border-left: 1px solid var(--background-color-2);
+    box-sizing: border-box;
+
+}
+
+nav ul li a span,
+nav ul li p span {
+    transform: translate(0, -20px);
+}
+
+nav ul li a.first {
+    padding: 50px 15px 0 15px ;
+    height: 150px;
+    background: linear-gradient(135deg, var(--background-color-1) 105px, var(--background-color-2) 0);
+
+
+}
+
+
+nav ul li a.active,
+nav ul li p.active {
+    border-left: 0;
+}
+
+nav ul li:nth-child(odd) {
+    background: linear-gradient(135deg, var(--background-color-1) 70px, var(--background-color-2) 0);
+
+}
+
+nav ul li:nth-child(even) {
+    background: linear-gradient(135deg, var(--background-color-2) 70px, var(--background-color-1) 0);
+}
+
+/* Wenn Zeit kann ich hier weiter machen => Es geht um die Ordnerdingens der Navigation
+nav ul li a,
+nav ul li p {
+    display: block;
+    height: 70px;
+    margin: 0;
+    padding: 20px;
+}
+*/
+
+
 
 
 img {
