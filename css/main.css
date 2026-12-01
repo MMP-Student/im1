@@ -1,13 +1,34 @@
+html{
+    background-color: #B89B7B;
+    scroll-behavior: smooth;
+}
+
+:root
+{
+    --background-color-1: #FFF0DB;
+    --background-color-2: #CEC5FF;
+    --text-color-titel: #323735;
+    --text-color-alt: #21426B;
+    --text-color-fliesstext: #444A48;
+
+}
 
 body{
-    background-color: #B89B7B;
+    margin: 50px;
+    padding:20px;
+    background-color: var(--background-color-1) ;
 }
+
+
+nav {
+    gap: 30px;
+}
+
 
 img {
     width: 300px;
     height: auto;
-    display: block;
-}
+    }
 
 section img {
     width: auto;
