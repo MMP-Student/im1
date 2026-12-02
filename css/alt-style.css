@@ -1,0 +1,104 @@
+html{
+    background-color: #B89B7B;
+    scroll-behavior: smooth;
+}
+
+:root
+{
+    --background-color-1: #FFF0DB;
+    --background-color-2: #CEC5FF;
+    --text-color-titel: #323735;
+    --text-color-alt: #21426B;
+    --text-color-fliesstext: #444A48;
+    --font-heads: "IM Fell English SC", Serif;
+
+}
+
+
+body{
+    width: calc(100% - 200px);
+    margin: 50px auto;
+    padding:20px 70px 20px 20px;
+    background-color: var(--background-color-2) ;
+    position: relative;
+    min-height: 1000px;
+    max-width: 1000px;
+}
+
+
+/*Navigation und die Seitenleiste*/
+
+nav {
+    background-color: var(--background-color-1);
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+
+
+}
+
+
+
+nav ul li a,
+nav ul li p {
+    display: grid;
+    place-items: center;
+
+    height: 160px;
+    padding: 0 15px;
+    margin: 0;
+
+    text-decoration: none;
+    box-sizing: border-box;
+    border-left: 1px solid var(--background-color-1);
+
+
+}
+
+nav ul li a span,
+nav ul li p span {
+    transform: translate(0, -25px);
+}
+
+nav ul li a.first {
+    padding: 50px 15px 0 15px ;
+    height: 170px;
+    background: linear-gradient(135deg, var(--background-color-1) 120px, var(--background-color-2) 0);
+
+
+}
+
+
+nav ul li a.active,
+nav ul li p.active {
+    border-left: 0;
+}
+
+nav ul li:nth-child(odd) {
+    background: linear-gradient(135deg, var(--background-color-1) 114px, var(--background-color-2) 0);
+
+}
+
+nav ul li:nth-child(even) {
+    background: linear-gradient(135deg, var(--background-color-2) 114px, var(--background-color-1) 0);
+}
+
+
+
+
+
+

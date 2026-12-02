@@ -3,22 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <title>Kontakt</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 <header>
 
     <nav>
-        <a href="../index.html">Home</a>
-        <a  href="ueber-mich.html">Über mich</a>
-        <a class= "active" href="#">Kontakt</a>
+        <ul>
+            <li> <a class="first" href="../index.html"> <span>Home</span></a> </li>
+            <li> <a href="ueber-mich.html"><span>Über mich</span></a> </li>
+            <li> <a class="active" href="#"><span>Kontakt</span></a> </li>
+            <li> <p id="darkmode"><span> Darkmode</span> </p></li>
+        </ul>
     </nav>
 
-    <h1> Kontakt</h1>
+    <main>
+        <h1> Kontakt </h1>
+        <form>
+            <label>
+                <span> Name: </span>
+                <input type="text">
+            </label>
+            <label>
+                <span> E-Mail: </span>
+                <input type="email">
+            </label>
+            <label>
+                <span> Mitteilung: </span>
+                <textarea rows="10"></textarea>
+            </label>
+            <input class="submit-button" type="submit" value="Formular einreichen">
+            <!-- damit es funktioniert muss man es in einem Formular haben-->
+        </form> <!-- definiert ein Formular -->
+        </main>
+
 </header>
-
-<main>
-
-</main>
 
 
 

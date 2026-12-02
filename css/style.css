@@ -15,18 +15,23 @@ html{
 }
 
 
-
+/* Hier mache ich das es aussieht wie ein Notizblock (max Breite, und minimales Padding)*/
 body{
-    margin: 50px;
+    width: calc(100% - 200px);
+    margin: 50px auto;
     padding:20px 70px 20px 20px;
     background-color: var(--background-color-1) ;
     position: relative;
+    min-height: 1000px;
+    max-width: 1000px;
+
 }
 
 
+/*Navigation*/
 
+/*positionierung + Drehung */
 nav {
-    gap: 30px;
     writing-mode: vertical-rl;
     text-orientation: mixed;
     position: absolute;
@@ -35,6 +40,8 @@ nav {
     bottom: 0;
 
 }
+
+/*Positionoerung der Elemente */
 
 nav ul {
     display: flex;
@@ -45,6 +52,7 @@ nav ul {
     margin: 0;
     padding: 0;
 
+
 }
 
 
@@ -54,25 +62,28 @@ nav ul li p {
     display: grid;
     place-items: center;
 
-    height: 100px;
+    height: 160px;
     padding: 0 15px;
     margin: 0;
 
     text-decoration: none;
-    border-left: 1px solid var(--background-color-2);
     box-sizing: border-box;
+    border-left: 1px solid var(--background-color-2);
+
 
 }
 
+/*Positionoerung des Textes in der Scheinbaren mitte und nicht in der Wirklichen mitten*/
+
 nav ul li a span,
 nav ul li p span {
-    transform: translate(0, -20px);
+    transform: translate(0, -25px);
 }
 
 nav ul li a.first {
     padding: 50px 15px 0 15px ;
-    height: 150px;
-    background: linear-gradient(135deg, var(--background-color-1) 105px, var(--background-color-2) 0);
+    height: 170px;
+    background: linear-gradient(135deg, var(--background-color-1) 120px, var(--background-color-2) 0);
 
 
 }
@@ -84,24 +95,13 @@ nav ul li p.active {
 }
 
 nav ul li:nth-child(odd) {
-    background: linear-gradient(135deg, var(--background-color-1) 70px, var(--background-color-2) 0);
+    background: linear-gradient(135deg, var(--background-color-1) 114px, var(--background-color-2) 0);
 
 }
 
 nav ul li:nth-child(even) {
-    background: linear-gradient(135deg, var(--background-color-2) 70px, var(--background-color-1) 0);
+    background: linear-gradient(135deg, var(--background-color-2) 114px, var(--background-color-1) 0);
 }
-
-/* Wenn Zeit kann ich hier weiter machen => Es geht um die Ordnerdingens der Navigation
-nav ul li a,
-nav ul li p {
-    display: block;
-    height: 70px;
-    margin: 0;
-    padding: 20px;
-}
-*/
-
 
 
 
@@ -115,6 +115,55 @@ section img {
     height: 300px;
     transform: rotate(90deg);
 
+}
+
+
+/*kontakt Formular Styling */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /*weil es auf den ganzen Bildschirm gehen soll
+        margin: auto; */
+    max-width: 500px;
+    padding:20px 50px 20px 20px;
+
+
+}
+
+form span {
+    font-weight: bold;
+    color: var(--text-color-fliesstext);
+    padding-bottom: 20px;
+    display: block; /* weil wein span kein platz in anspruch nimmt, brauchen wir das */
+
+}
+
+form input, form textarea /* mit einem komma dazwischen kann man beides ansprechen */
+{
+    background-color: white;
+    padding: 10px 15px;
+    border: 1px solid var(--text-color-titel);
+    width: 100%;
+    border-radius: 5px;
+
+}
+
+.submit-button {
+    background-color: var(--background-color-2);
+    color: var(--text-color-titel);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    width: fit-content;
+    cursor: pointer;
+    transition: background-colorv 0.3s ease; /* muss bei Button sein und nicht erst bei hover*/
+}
+
+.submit-button:hover {
+    background-color: var(--text-color-alt);
+    color: var(--background-color-2);
 }
 
 
