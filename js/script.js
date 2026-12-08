@@ -1,19 +1,21 @@
-const accordion = document.getElementsByClassName('container');
+const accordion = document.getElementsByClassName('content');
+const labels = document.getElementsByClassName('label');
 
-for (let i = 0; i < accordion.length; i++) {
+for (let i = 0; i < labels.length; i++) {
 
-    accordion[i].addEventListener('click', function () {
+    labels[i].addEventListener('click', function () {
 
         // Alle anderen Stifte schliessen
         for (let j = 0; j < accordion.length; j++) {
-            if (accordion[j] !== this) {
-                accordion[j].classList.remove('active');
+            if (j !== i) {
+                accordion[j].classList.remove('open');
             }
         }
 
         // Angeclickten Stift öffnen oder schliessen
-        this.classList.toggle('active');
+        accordion[i].classList.toggle('open');
 
     });
+
 
 }

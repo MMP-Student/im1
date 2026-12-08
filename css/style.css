@@ -22,8 +22,11 @@ body{
     padding:20px 70px 20px 20px;
     background-color: var(--background-color-1) ;
     position: relative;
-    min-height: 1000px;
+    min-width: 320px;
     max-width: 1000px;
+    min-height: 1000px;
+
+
 
 }
 
@@ -32,6 +35,7 @@ body{
 
 /*positionierung + Drehung */
 nav {
+    background-color: var(--background-color-1);
     writing-mode: vertical-rl;
     text-orientation: mixed;
     position: absolute;
@@ -55,7 +59,14 @@ nav ul {
 
 }
 
-
+nav ul::after {
+    content: "";
+    display: block;
+    width: 49px;
+    height: 100%;
+    background-color: var(--background-color-1);
+    border-left: 1px solid var(--background-color-2);
+}
 
 nav ul li a,
 nav ul li p {
@@ -73,6 +84,7 @@ nav ul li p {
 
 }
 
+
 /*Positionoerung des Textes in der Scheinbaren mitte und nicht in der Wirklichen mitten*/
 
 nav ul li a span,
@@ -84,8 +96,6 @@ nav ul li a.first {
     padding: 50px 15px 0 15px ;
     height: 170px;
     background: linear-gradient(135deg, var(--background-color-1) 120px, var(--background-color-2) 0);
-
-
 }
 
 
@@ -108,15 +118,7 @@ nav ul li:nth-child(even) {
 img {
     width: 300px;
     height: auto;
-    }
-
-section img {
-    width: auto;
-    height: 300px;
-    transform: rotate(90deg);
-
 }
-
 
 /*kontakt Formular Styling */
 
@@ -166,68 +168,45 @@ form input, form textarea /* mit einem komma dazwischen kann man beides ansprech
     color: var(--background-color-2);
 }
 
-
-
-/*from here on is Acoordeon stuff*/
-
-
-.accordion .container {
+.accordion .container{
     position: relative;
-    margin: 10px 10px;
+    margin: 10px;
 }
 
-/* Position the labels relative to the .container. Add padding to the top and bottom and increase font size. Also make it's cursor a pointer */
+/*accordion */
 
-.accordion .label {
+.accordion .label  {
     position: relative;
-    padding: 10px 0;
-    font-size: 30px;
-    color: black;
+    padding: 10px;
+}
+
+.accordion .label img {
+    width: 300px;
+    height: auto;
     cursor: pointer;
 }
-
-
-/* Position the plus sign 5px from the right. Center it using the transform property. */
-
-.accordion .label::before {
-    content: '+';
-    color: black;
-    position: absolute;
-    top: 50%;
-    right: -5px;
-    font-size: 30px;
-    transform: translateY(-50%);
-}
-
-/* Hide the content (height: 0), decrease font size, justify text and add transition */
-
 .accordion .content {
-    position: relative;
-    background: white;
+    background-color: var(--background-color-2);
+    padding: 0;
+    border-radius: 20px;
+
+    /*make the normal state so its not shown*/
     height: 0;
-    font-size: 20px;
-    text-align: justify;
-    width: 780px;
     overflow: hidden;
-    transition: 0.5s;
+    transition: height 0.5s;
 }
 
-/* Add a horizontal line between the contents */
+.accordion .content.open {
+    height: auto;
+    padding: 20px;
+}
 
-.accordion hr {
-    width: 100px;
-    margin-left: 0;
-    border: 1px solid grey;
+.accordion .container button {
+    background-color: var(--background-color-1);
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+
 }
 
 
-.accordion .container.active .content {
-    height: 150px;
-}
-
-/* Changes from plus sign to negative sign once active */
-
-.accordion .container.active .label::before {
-    content: '-';
-    font-size: 30px;
-}
