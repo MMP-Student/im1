@@ -10,13 +10,15 @@ html{
     --text-color-titel: #323735;
     --text-color-alt: #21426B;
     --text-color-fliesstext: #444A48;
-    --font-heads: "IM Fell English SC", Serif;
-
+    --font-titles: "IM Fell English SC", serif;
+    --font-text: "Roboto";
+    --post-it-dimension: 300px;
 }
 
 
-/* Hier mache ich das es aussieht wie ein Notizblock (max Breite, und minimales Padding)*/
 body{
+
+    /* Hier mache ich das es aussieht wie ein Notizblock (max Breite, und minimales Padding)*/
     width: calc(100% - 200px);
     margin: 50px auto;
     padding:20px 70px 20px 20px;
@@ -26,9 +28,24 @@ body{
     max-width: 1000px;
     min-height: 1000px;
 
-
-
+    /*Basic Setup*/
+    color: var(--text-color-fliesstext);
+    font-family: var(--font-text);
 }
+
+h1, h2, h3 {
+    font-family: var(--font-titles);
+    color: var(--text-color-titel);
+    text-transform: uppercase;
+}
+
+.post-it{
+    background-color: var(--background-color-2);
+    padding: 10px;
+    width: var(--post-it-dimension);
+    height: var(--post-it-dimension);
+}
+
 
 
 /*Navigation*/
@@ -42,6 +59,8 @@ nav {
     right: 0;
     top: 0;
     bottom: 0;
+    font-family: var(--font-titles);
+    text-transform: uppercase;
 
 }
 
