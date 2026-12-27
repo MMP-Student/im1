@@ -10,7 +10,7 @@ html{
     --text-color-titel: #323735;
     --text-color-alt: #21426B;
     --text-color-fliesstext: #444A48;
-    --font-titles: "IM Fell English SC", serif;
+    --font-titles: "IM Fell English SC";
     --font-text: "Roboto";
     --post-it-dimension: 300px;
 
@@ -29,11 +29,11 @@ body{
 
     /*Basic Setup*/
     color: var(--text-color-fliesstext);
-    font-family: var(--font-text);
+    font-family: var(--font-text), sans-serif;
 }
 
 h1, h2, h3 {
-    font-family: var(--font-titles);
+    font-family: var(--font-titles), serif;
     color: var(--text-color-titel);
     text-transform: uppercase;
 }
@@ -48,7 +48,7 @@ nav {
     right: 0;
     top: 0;
     bottom: 0;
-    font-family: var(--font-titles);
+    font-family: var(--font-titles), serif;
     text-transform: uppercase;
 
 }
