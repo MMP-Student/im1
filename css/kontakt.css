@@ -1,0 +1,43 @@
+
+/*kontakt Formular Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 40vw;
+}
+
+form span {
+    font-weight: bold;
+    color: var(--text-color-fliesstext);
+    padding-bottom: 20px;
+    display: block; /* weil wein span kein platz in anspruch nimmt, brauchen wir das */
+
+}
+
+
+form input, form textarea /* mit einem komma dazwischen kann man beides ansprechen */
+{
+    background-color: white;
+    padding: 10px 15px;
+    border: 1px solid var(--text-color-titel);
+    width: 100%;
+    border-radius: 5px;
+
+}
+
+.submit-button {
+    background-color: var(--background-color-2);
+    color: var(--text-color-titel);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    width: fit-content;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* muss bei Button sein und nicht erst bei hover*/
+}
+
+.submit-button:hover {
+    background-color: var(--text-color-alt);
+    color: var(--background-color-2);
+}

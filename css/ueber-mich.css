@@ -1,0 +1,54 @@
+body {
+    background-color: var(--background-color-2);
+}
+
+nav {
+    background-color: var(--background-color-2);
+}
+
+nav ul li a.active,
+nav ul li p.active {
+    border-left: 1px solid var(--background-color-2);
+}
+
+.post-it {
+    background-color: var(--background-color-1);
+    padding: 10px;
+    width: var(--post-it-dimension);
+    height: var(--post-it-dimension);
+    max-width: 300px;
+    max-height: 300px;
+
+
+    overflow-y: auto;
+    overflow-wrap: break-word;
+
+    font-size: clamp(0.75rem, 1.2vw, 1rem);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.wer {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.img-portrait {
+    grid-column: 2;
+    grid-row: 2;
+    z-index: 2;
+    height: 5rem;
+    display: grid;
+    justify-items: center;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+
+.impressum {
+    grid-column: 3;
+    grid-row: 3;
+}
